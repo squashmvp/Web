@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+    <style>
+      h1 {
+        text-align: center;
+      }
+      svg {
+        display: block;
+        margin-left: auto;
+        margin-right: auto;
+      }
+    </style>
+  <body>
+    <h1> SVG Practice </h1>
+    <section>
+      <svg width="400" height="400" viewbox="0 0 400 360"
+      xmlns="http://www.w3.org/2000/svg">
+<!Effects>
+        <radialGradient id="Radial1">
+          <stop offset="0" stop-color="yellow"/>
+          <stop offset="0.8" stop-color="yellow" stop-opacity="0.1" />
+          <stop offset="1" stop-color="white" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="Radial2">
+          <stop offset="0" stop-color="red"/>
+          <stop offset="0.8" stop-color="red" stop-opacity="0.1" />
+          <stop offset="1" stop-color="white" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="BG">
+          <stop offset="0" stop-color="rgb(133,188,175)"/>
+          <stop offset="0.6" stop-color="rgb(201,237,228)"/>
+          <stop  offset="1" stop-color="rgb(225,244,239)" />
+        </radialGradient>
+<!Background>
+        <rect x="0" y="0" width="400" height="400" fill="url(#BG)"
+        stroke="white" stroke-width="5" />
+
+<!Tree>
+        <ellipse cx="200" cy="350" rx="100" ry="25" fill="#75968e" />
+        <path d="M 200 50
+        Q 175 125 150 125 Q 165 125 175 120
+        Q 125 200 100 200 Q 125 200 150 190
+        Q 100 300 50 295 Q 200 305 350 295
+        Q 310 300 250 190 Q 275 200 300 200
+        Q 235 165 225 120 Q 235 125 250 125
+        Q 225 125 200 50" fill="green" stroke="green"
+        stroke-width="3"/>
+        <path d="M 175 300
+        Q 175 355 165 350 Q 200 358 235 350
+        Q 225 355 225 300" fill="#827031" stroke="#827031"
+        stroke-width="3"/>
+        <path d="M 200 10
+        L 225 75 165 35 235 35 175 75 200 10"
+        stroke="yellow" fill="yellow" stroke-width="1" />
+<! Lights>
+        <path d="M 120 300
+        Q 280 275 290 250"
+        stroke="#0a440b" stroke-width="2" fill="none" stroke-linecap="round" />
+        <path d="M 120 240
+        Q 230 220 260 170"
+        stroke="#0a440b" stroke-width="2" fill="none" stroke-linecap="round" />
+        <path d="M 150 150
+        Q 210 140 230 110"
+        stroke="#0a440b" stroke-width="2" fill="none" stroke-linecap="round" />
+        <rect x="120" y="285" width="25" height="25" fill="url(#Radial1)" />
+        <rect x="200" y="270" width="25" height="25" fill="url(#Radial2)" />
+        <rect x="278" y="238" width="25" height="25" fill="url(#Radial1)" />
+        <rect x="105" y="230" width="25" height="25" fill="url(#Radial2)" />
+        <rect x="185" y="205" width="25" height="25" fill="url(#Radial1)" />
+        <rect x="248" y="158" width="25" height="25" fill="url(#Radial2)" />
+        <rect x="195" y="118" width="25" height="25" fill="url(#Radial1)" />
+
+<!Ornaments>
+        <circle cx="215" cy="235" r="10" stroke="red" stroke-width="1.5"
+        fill="red"/>
+        <circle cx="115" cy="205" r="8" stroke="red" stroke-width="1.5"
+        fill="red"/>
+        <circle cx="155" cy="145" r="10" stroke="red" stroke-width="1.5"
+        fill="red"/>
+        <circle cx="215" cy="105" r="8" stroke="red" stroke-width="1.5"
+        fill="red"/>
+        <circle cx="255" cy="305" r="14" stroke="red" stroke-width="1.5"
+        fill="red"/>
+        <circle cx="155" cy="275" r="10" stroke="red" stroke-width="1.5"
+        fill="red"/>
+        <circle cx="260" cy="195" r="10" stroke="red" stroke-width="1.5"
+        fill="red"/>
+        <circle cx="210" cy="160" r="8" stroke="red" stroke-width="1.5"
+        fill="red"/>
+        <circle cx="165" cy="220" r="14" stroke="red" stroke-width="1.5"
+        fill="red"/>
+        <circle cx="265" cy="265" r="8" stroke="red" stroke-width="1.5"
+        fill="red"/>
+      </svg>
+    </section>
+  </body>
+</html>
